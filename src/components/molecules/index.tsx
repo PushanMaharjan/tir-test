@@ -1,4 +1,4 @@
 export * from "./Container";
 export * from "./Card";
 export * from "./Input";
-export * from "./Textarea";
+export * from "./TextArea";
